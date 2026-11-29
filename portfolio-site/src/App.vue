@@ -25,10 +25,11 @@ onMounted(() => {
         <div class="brand-mark">
           <img src="/quantgems-mark.svg" alt="" aria-hidden="true" />
         </div>
-        <h1 class="brand-title">
-          <span class="brand-title-name">QuantGems®</span>
-          <span>投資組合</span>
-        </h1>
+        <div class="brand-title">
+          <p class="brand-kicker">PORTFOLIO · MARKOWITZ</p>
+          <h1 class="brand-title-name">QuantGems®</h1>
+          <span class="brand-title-product">效率前緣</span>
+        </div>
       </div>
       <AuthBar />
     </header>

@@ -82,9 +82,9 @@ async function handleLogout() {
   gap: 6px;
   max-width: 12rem;
   padding: 3px 5px 3px 3px;
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(212, 175, 110, 0.22);
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.52);
+  background: rgba(8, 15, 28, 0.55);
 }
 
 .auth-avatar {
@@ -94,15 +94,15 @@ async function handleLogout() {
   height: 26px;
   flex: 0 0 26px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #0ea5e9, #2dd4bf);
-  color: #02121c;
+  background: linear-gradient(165deg, rgba(232, 201, 138, 0.9), rgba(201, 165, 106, 0.85));
+  color: #1a1408;
   font-size: 0.7rem;
   font-weight: 900;
 }
 
 .auth-name {
   font-size: 0.82rem;
-  color: #cbd5e1;
+  color: #f4e6c4;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -119,14 +119,14 @@ async function handleLogout() {
 }
 
 .plan-pill {
-  color: #041311;
-  background: linear-gradient(135deg, #67e8f9, #5eead4);
+  color: #1a1408;
+  background: linear-gradient(135deg, #f0d9a8, #c9a56a);
 }
 
 .user-pill {
-  border: 1px solid rgba(148, 163, 184, 0.28);
-  background: rgba(15, 23, 42, 0.7);
-  color: #e2e8f0;
+  border: 1px solid rgba(212, 175, 110, 0.28);
+  background: rgba(8, 15, 28, 0.7);
+  color: #f4e6c4;
 }
 
 a.btn-auth {
@@ -144,43 +144,44 @@ a.btn-auth {
   border: 1px solid transparent;
   cursor: pointer;
   background: transparent;
-  color: #e2e8f0;
+  color: #f4e6c4;
   min-height: 44px;
 }
 
 .btn-auth.main-link {
-  color: #93c5fd;
+  color: #c9a56a;
   border-color: transparent;
   padding-inline: 0.35rem;
+  letter-spacing: 0.03em;
 }
 
 .btn-auth.main-link:hover {
-  color: #bfdbfe;
+  color: #f7edd4;
 }
 
 .btn-auth.subscribe {
-  background: rgba(45, 212, 191, 0.12);
-  border-color: rgba(45, 212, 191, 0.45);
-  color: #ccfbf1;
+  background: linear-gradient(180deg, rgba(212, 175, 110, 0.16), rgba(212, 175, 110, 0.08));
+  border-color: rgba(212, 175, 110, 0.42);
+  color: #f0dfb8;
 }
 
 .btn-auth.subscribe:hover {
-  background: rgba(45, 212, 191, 0.22);
-  color: #fff;
+  background: rgba(212, 175, 110, 0.22);
+  color: #f7edd4;
 }
 
 .btn-auth.ghost {
-  border-color: rgba(148, 163, 184, 0.35);
-  color: #cbd5e1;
+  border-color: rgba(212, 175, 110, 0.28);
+  color: rgba(232, 201, 138, 0.82);
 }
 
 .btn-auth.ghost:hover {
-  background: rgba(148, 163, 184, 0.12);
+  background: rgba(212, 175, 110, 0.1);
 }
 
 .btn-auth.google {
   background: #fff;
-  border-color: rgba(148, 163, 184, 0.35);
+  border-color: rgba(212, 175, 110, 0.28);
   color: #1f2937;
 }
 
