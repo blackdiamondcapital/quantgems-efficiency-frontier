@@ -27,8 +27,10 @@ onMounted(() => {
         </div>
         <div class="brand-title">
           <p class="brand-kicker">PORTFOLIO · MARKOWITZ</p>
-          <h1 class="brand-title-name">QuantGems®</h1>
-          <span class="brand-title-product">效率前緣</span>
+          <div class="brand-title-row">
+            <h1 class="brand-title-name">QuantGems®</h1>
+            <span class="brand-title-product">效率前緣</span>
+          </div>
         </div>
       </div>
       <AuthBar />
